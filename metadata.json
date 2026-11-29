@@ -1,0 +1,6 @@
+{
+  "name": "RUNNER'S CLUB",
+  "description": "RUN MORE. WIN MORE. Weekly and monthly running competitions, distance tracking, leaderboards, and runner achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
